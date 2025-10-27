@@ -1,0 +1,4 @@
+101, Kathmandu, East, 4.0, 50000.0, Not Available
+202, Bharatpur, North, 10.0, 95000.0, Not Available
+303, Nepalgunj, South, 3.0, 60000.0, Not Available
+444, Bhaktapur, West, 6.5, 80000.0, Not Available

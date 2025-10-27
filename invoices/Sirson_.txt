@@ -1,0 +1,12 @@
+
+Action: rent
+Customer: Sirson
+Land Details:
+	Kitta: 202
+	City: Bharatpur
+	Direction: North
+	Anna: 10.0
+	Price: 95000.0
+	Duration: 2 months
+---------------------------------------------------
+Date: 2024-05-04 14:10:24

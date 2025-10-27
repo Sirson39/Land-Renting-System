@@ -1,0 +1,12 @@
+
+Action: rent
+Customer: Sd
+Land Details:
+	Kitta: 444
+	City: Bhaktapur
+	Direction: West
+	Anna: 6.5
+	Price: 80000.0
+	Duration: 2 months
+---------------------------------------------------
+Date: 2024-05-04 14:18:27

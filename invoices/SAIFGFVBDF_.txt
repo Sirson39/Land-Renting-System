@@ -1,0 +1,12 @@
+
+Action: rent
+Customer: SAIFGFVBDF
+Land Details:
+	Kitta: 303
+	City: Nepalgunj
+	Direction: South
+	Anna: 3.0
+	Price: 60000.0
+	Duration: 2 months
+---------------------------------------------------
+Date: 2024-05-04 14:13:31
